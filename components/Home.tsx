@@ -1,6 +1,5 @@
-
 import React, { useState } from 'react';
-import { Settings as SettingsIcon, Play } from 'lucide-react';
+import { Settings as SettingsIcon, Play, Zap } from 'lucide-react';
 
 interface HomeProps {
   initialText: string;
@@ -14,7 +13,10 @@ const Home: React.FC<HomeProps> = ({ initialText, onStart, onOpenSettings }) => 
   return (
     <div className="max-w-3xl mx-auto px-6 py-12 flex flex-col h-screen">
       <header className="flex justify-between items-center mb-8">
-        <h1 className="text-3xl font-extrabold tracking-tight">RSVP Flash</h1>
+        <h1 className="text-3xl font-extrabold tracking-tight flex items-center gap-2">
+          <span>Flash</span>
+          <Zap size={28} className="text-yellow-400" />
+        </h1>
         <button 
           onClick={onOpenSettings}
           className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
