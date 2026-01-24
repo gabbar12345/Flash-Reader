@@ -16,6 +16,7 @@ const App: React.FC = () => {
   });
   const [text, setText] = useState(SAMPLE_TEXT);
   const [words, setWords] = useState<WordData[]>([]);
+
   const [speed, setSpeed] = useState(() => {
     const saved = localStorage.getItem('rsvp_speed');
     return saved ? parseInt(saved, 10) : 300;

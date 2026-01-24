@@ -1,4 +1,3 @@
-
 export type Theme = 'light' | 'dark' | 'system';
 
 export interface Settings {
@@ -10,6 +9,7 @@ export interface Settings {
   rewindOnPause: 'off' | '5' | '10' | 'sentence';
   fontSize: number;
   showGuides: boolean;
+  guideOffset: number;  // Horizontal offset for guides
 }
 
 export interface WordData {

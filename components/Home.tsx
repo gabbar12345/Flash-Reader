@@ -2,13 +2,12 @@ import React, { useState } from 'react';
 import { Settings as SettingsIcon, Play, Zap } from 'lucide-react';
 
 interface HomeProps {
-  initialText: string;
   onStart: (text: string) => void;
   onOpenSettings: () => void;
 }
 
-const Home: React.FC<HomeProps> = ({ initialText, onStart, onOpenSettings }) => {
-  const [text, setText] = useState(initialText);
+const Home: React.FC<HomeProps> = ({ onStart, onOpenSettings }) => {
+  const [text, setText] = useState('');
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-12 flex flex-col h-screen">
