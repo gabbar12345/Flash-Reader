@@ -21,7 +21,22 @@ const Home: React.FC<HomeProps> = ({ onStartReading }) => {
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-12">
-      <h1 className="text-4xl font-bold mb-2">RSVP Flash Reader</h1>
+      <h1 className="text-4xl font-black mb-8 flex items-center gap-0">
+        {/* Speed lines */}
+        <span className="relative mr-2">
+          <span className="absolute -left-8 top-1/2 -translate-y-1/2 text-red-500 text-2xl tracking-tighter">
+            ━━━
+          </span>
+          <span className="absolute -left-12 top-1/3 text-red-500 text-xl tracking-tighter opacity-60">
+            ━━
+          </span>
+        </span>
+
+        {/* Flash text with red color */}
+        <span className="text-red-400 tracking-widest" style={{ letterSpacing: '0.15em' }}>
+          FLASH READER
+        </span>
+      </h1>
       <p className="text-slate-600 dark:text-slate-400 mb-8">
         Upload a file or paste your text to start rapid reading
       </p>
