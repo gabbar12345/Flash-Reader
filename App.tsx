@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useCallback } from 'react';
 import Home from './components/Home';
 import Reader from './components/Reader';
@@ -16,6 +15,7 @@ const App: React.FC = () => {
   });
   const [text, setText] = useState(SAMPLE_TEXT);
   const [words, setWords] = useState<WordData[]>([]);
+
   const [speed, setSpeed] = useState(() => {
     const saved = localStorage.getItem('rsvp_speed');
     return saved ? parseInt(saved, 10) : 300;
@@ -68,8 +68,7 @@ const App: React.FC = () => {
     <div className="min-h-screen bg-white dark:bg-black text-slate-900 dark:text-slate-100 transition-colors duration-300 overflow-hidden font-sans">
       {view === 'home' && (
         <Home 
-          initialText={text} 
-          onStart={startReading} 
+          onStartReading={startReading}
           onOpenSettings={navigateToSettings} 
         />
       )}
