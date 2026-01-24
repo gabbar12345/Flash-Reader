@@ -119,7 +119,7 @@ const Reader: React.FC<ReaderProps> = ({ words, speed, setSpeed, settings, onClo
       <div className="relative w-full flex items-center justify-center flex-1 overflow-hidden">
         {/* Optional Guide Lines */}
         {settings.showGuides && (
-          <div className="absolute inset-0 pointer-events-none flex items-center justify-center" style={{ marginRight: '120px' }}>
+          <div className="absolute inset-0 pointer-events-none flex items-center justify-center" style={{ marginRight: '70px' }}>
             <div className="relative" style={{ marginLeft: `${settings.guideOffset || 0}px` }}>
                <div className="absolute w-40 h-[1px] bg-slate-300 dark:bg-slate-700 -translate-y-[2em] -translate-x-1/2 left-1/2 opacity-30"></div>
                <div className="absolute w-40 h-[1px] bg-slate-300 dark:bg-slate-700 translate-y-[2em] -translate-x-1/2 left-1/2 opacity-30"></div>
