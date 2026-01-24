@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { ArrowLeft, Check, HelpCircle } from 'lucide-react';
 import { Settings, Theme } from '../types';
