@@ -27,7 +27,7 @@ const Home: React.FC<HomeProps> = ({ onStartReading }) => {
           <span className="absolute -left-8 top-1/2 -translate-y-1/2 text-red-500 text-2xl tracking-tighter">
             ━━━
           </span>
-          <span className="absolute -left-12 top-1/3 text-red-500 text-xl tracking-tighter opacity-60">
+          <span className="absolute -left-12 top-1/3 text-red-500 text-xl tracking-tighter">
             ━━
           </span>
         </span>
