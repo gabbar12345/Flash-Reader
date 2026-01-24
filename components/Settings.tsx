@@ -75,7 +75,7 @@ const SettingsView: React.FC<SettingsProps> = ({ settings, onUpdate, onBack }) =
                     className="w-8 h-8 rounded-full border-2 border-slate-200 dark:border-slate-700 transition-transform hover:scale-110 flex items-center justify-center"
                     style={{ backgroundColor: color }}
                   >
-                    {settings.fontColor === color && <Check size={16} className={color === '#FFFFFF' ? 'text-black' : 'text-white'} />}
+                    {settings.fontColor === color && <Check size={16} className={color === '#FFFFFF' ? 'text-black' : '#808080'} />}
                   </button>
                 ))}
               </div>
