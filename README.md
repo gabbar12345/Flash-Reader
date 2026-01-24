@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/temp/2
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/02520855-7d4b-48b2-9b46-a4866defc5b5/deploy-status)](https://app.netlify.com/projects/flash-reader/deploys)
