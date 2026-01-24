@@ -1,12 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## 📖 How to Use
 
-# Run and deploy your AI Studio app
+### Getting Started
+1. **Input Text**: Paste any article, email, or document into the text box
+2. **Set Your Speed**: Start at 300-400 WPM if you're new to speed reading
+3. **Choose Your Theme**: Select Day or Night mode based on your preference
+4. **Hit Start**: Click "Start Reading" to enter the reader view
 
-This contains everything you need to run your app locally.
+### Reading Tips
+- **Focus on the Red Letter**: Keep your eyes fixed on the red character
+- **Trust Your Peripheral Vision**: Let your brain absorb the full word
+- **Start Slow**: Begin at 300 WPM and gradually increase
+- **Practice Regularly**: Your brain adapts quickly with consistent use
+- **Use Rewind**: Don't worry about missing words—just pause and it auto-rewinds
 
-View your app in AI Studio: https://ai.studio/apps/temp/2
+## 🧠 The Science Behind It
+
+### RSVP Technology
+Traditional reading requires your eyes to move (saccade) across each line of text. These eye movements consume time and energy. RSVP eliminates saccades by presenting words sequentially at a fixed point, allowing your brain to process information faster.
+
+### The Red Anchor (ORP) Algorithm
+The **Optimal Recognition Point** is the character in a word that your brain uses to identify the entire word most efficiently. FocusFlow calculates the ORP for each word and highlights it in red, training your eyes to fixate on a single point while your brain processes the complete word.
+
+**ORP Calculation:**
+- 1-letter words: 1st character
+- 2-5 letter words: 2nd character
+- 6-9 letter words: 3rd character
+- 10-13 letter words: 4th character
+- 14+ letter words: 5th character
 
 ## Run Locally
 
